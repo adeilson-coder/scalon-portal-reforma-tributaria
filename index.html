@@ -1,0 +1,2370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal da Reforma Tributária | Inteligência Contábil &amp; Tributária</title>
+  <meta name="description" content="Portal oficial de orientação sobre a Reforma Tributária do Consumo (EC 132/2023, LC 214/2025, LC 227/2026, Regulamentos e Atos Conjuntos RFB/CGIBS)." />
+  <style>
+    :root {
+      --navy-950: #09192b;
+      --navy-900: #0f2942;
+      --navy-800: #163a5f;
+      --navy-700: #1e4d7b;
+      --navy-100: #e6eef6;
+      --navy-50: #f2f6fa;
+
+      --slate-900: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50: #f8fafc;
+
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-500: #10b981;
+      --emerald-100: #d1fae5;
+      --emerald-50: #ecfdf5;
+
+      --amber-700: #b45309;
+      --amber-100: #fef3c7;
+
+      --white: #ffffff;
+      --shadow-sm: 0 1px 3px rgba(15, 41, 66, 0.08);
+      --shadow-md: 0 6px 18px rgba(15, 41, 66, 0.08);
+      --shadow-lg: 0 12px 28px rgba(15, 41, 66, 0.12);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --transition: 0.2s ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--slate-800);
+      background-color: var(--slate-50);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--navy-700);
+      text-decoration: none;
+    }
+
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    a:focus-visible {
+      outline: 3px solid var(--emerald-500);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--emerald-600);
+      color: var(--white);
+      padding: 0.75rem 1rem;
+      z-index: 9999;
+      font-weight: 600;
+    }
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Top Status Bar */
+    .top-bar {
+      background: var(--navy-950);
+      color: var(--slate-200);
+      font-size: 0.84rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.55rem 0;
+    }
+
+    .dou-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #a7f3d0;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .dou-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-500);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+      flex-shrink: 0;
+    }
+
+    .top-bar-meta {
+      color: var(--slate-300);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    /* Header & Navigation */
+    .site-header {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 100%);
+      color: var(--white);
+      padding: 2rem 0 2.5rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--emerald-500), var(--emerald-700));
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--white);
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand p {
+      margin: 0.2rem 0 0;
+      font-size: 0.9rem;
+      color: var(--slate-300);
+    }
+
+    .main-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .main-nav a {
+      color: var(--slate-200);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.08);
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .main-nav a:hover {
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    /* Search Hero */
+    .search-box-wrap {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      backdrop-filter: blur(6px);
+    }
+
+    .search-label {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--emerald-100);
+    }
+
+    .search-row {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1 1 320px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.85rem 2.75rem 0.85rem 1rem;
+      border: 2px solid transparent;
+      border-radius: var(--radius-md);
+      font-size: 1rem;
+      color: var(--slate-900);
+      background: var(--white);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 0.65rem;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--slate-200);
+      border: none;
+      border-radius: 50%;
+      width: 26px;
+      height: 26px;
+      cursor: pointer;
+      color: var(--slate-700);
+      font-weight: 700;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: var(--white);
+      padding: 0.75rem 1.1rem;
+      border-radius: var(--radius-md);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background var(--transition);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    /* Section Commons */
+    main {
+      padding: 2.25rem 0 4rem;
+    }
+
+    .section {
+      margin-bottom: 3rem;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.35rem;
+      border-bottom: 2px solid var(--slate-200);
+      padding-bottom: 0.75rem;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--emerald-700);
+      margin-bottom: 0.25rem;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(1.25rem, 2vw, 1.6rem);
+      color: var(--navy-900);
+    }
+
+    .section-subtitle {
+      margin: 0.25rem 0 0;
+      color: var(--slate-600);
+      font-size: 0.95rem;
+    }
+
+    /* 3 Pillars: CBS / IBS / IS */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .pillar-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 4px solid var(--navy-800);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-card.pillar-ibs {
+      border-top-color: var(--emerald-600);
+    }
+
+    .pillar-card.pillar-is {
+      border-top-color: var(--amber-700);
+    }
+
+    .pillar-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--navy-100);
+      color: var(--navy-900);
+      margin-bottom: 0.6rem;
+    }
+
+    .pillar-ibs .pillar-badge {
+      background: var(--emerald-100);
+      color: var(--emerald-700);
+    }
+
+    .pillar-is .pillar-badge {
+      background: var(--amber-100);
+      color: var(--amber-700);
+    }
+
+    .pillar-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.15rem;
+      color: var(--navy-900);
+    }
+
+    .pillar-card p {
+      margin: 0 0 0.75rem;
+      font-size: 0.92rem;
+      color: var(--slate-600);
+    }
+
+    .pillar-meta {
+      font-size: 0.82rem;
+      color: var(--slate-700);
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 0.6rem 0.75rem;
+    }
+
+    /* Interactive Timeline (2026 - 2033) */
+    .timeline-box {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2rem;
+    }
+
+    .timeline-years {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .year-btn {
+      border: 1px solid var(--slate-300);
+      background: var(--slate-50);
+      color: var(--slate-700);
+      border-radius: var(--radius-md);
+      padding: 0.65rem 0.5rem;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-align: center;
+      transition: all var(--transition);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.15rem;
+    }
+
+    .year-btn small {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--slate-500);
+    }
+
+    .year-btn:hover {
+      border-color: var(--navy-700);
+      background: var(--navy-50);
+    }
+
+    .year-btn.active {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .year-btn.active small {
+      color: #a7f3d0;
+    }
+
+    .timeline-detail {
+      background: var(--navy-50);
+      border-left: 4px solid var(--emerald-600);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+    }
+
+    .timeline-detail h4 {
+      margin: 0 0 0.5rem;
+      color: var(--navy-900);
+      font-size: 1.1rem;
+    }
+
+    .timeline-detail ul {
+      margin: 0.5rem 0 0.75rem;
+      padding-left: 1.2rem;
+    }
+
+    .timeline-detail li {
+      margin-bottom: 0.35rem;
+      font-size: 0.93rem;
+    }
+
+    /* Filter Bars */
+    .filters-panel {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-group {
+      margin-bottom: 1rem;
+    }
+
+    .filter-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .filter-group-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--slate-600);
+      margin-bottom: 0.5rem;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .chip-btn {
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--slate-700);
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .chip-btn:hover {
+      border-color: var(--navy-700);
+      background: var(--navy-50);
+    }
+
+    .chip-btn.active {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .chip-btn.sector-chip.active {
+      background: var(--emerald-700);
+      border-color: var(--emerald-700);
+    }
+
+    .results-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: var(--slate-600);
+    }
+
+    /* Rule Cards (2-Layer Didactic Layout) */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 1.35rem;
+    }
+
+    @media (max-width: 440px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .rule-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .rule-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .tag {
+      font-size: 0.73rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+      background: var(--navy-100);
+      color: var(--navy-900);
+    }
+
+    .tag-emerald {
+      background: var(--emerald-100);
+      color: var(--emerald-700);
+    }
+
+    .rule-card h3 {
+      margin: 0 0 0.85rem;
+      font-size: 1.15rem;
+      line-height: 1.35;
+      color: var(--navy-900);
+    }
+
+    .layer-box {
+      border-radius: var(--radius-md);
+      padding: 0.95rem 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .layer-practice {
+      background: var(--emerald-50);
+      border: 1px solid #a7f3d0;
+    }
+
+    .layer-legal {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+    }
+
+    .layer-title {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.45rem;
+    }
+
+    .layer-practice .layer-title {
+      color: var(--emerald-700);
+    }
+
+    .layer-legal .layer-title {
+      color: var(--navy-800);
+    }
+
+    .layer-practice p {
+      margin: 0 0 0.65rem;
+      font-size: 0.92rem;
+      color: var(--slate-800);
+    }
+
+    .regime-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 560px) {
+      .regime-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .regime-item {
+      background: var(--white);
+      border: 1px solid #d1fae5;
+      border-radius: var(--radius-sm);
+      padding: 0.5rem 0.65rem;
+      font-size: 0.82rem;
+    }
+
+    .regime-item strong {
+      display: block;
+      color: var(--navy-900);
+      margin-bottom: 0.15rem;
+    }
+
+    .layer-legal p {
+      margin: 0 0 0.45rem;
+      font-size: 0.86rem;
+      color: var(--slate-700);
+    }
+
+    .official-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--navy-700);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--slate-200);
+      margin-top: auto;
+    }
+
+    .btn-action {
+      flex: 1 1 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.55rem 0.8rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--slate-700);
+      transition: all var(--transition);
+    }
+
+    .btn-action:hover {
+      background: var(--slate-100);
+      border-color: var(--slate-400);
+    }
+
+    .btn-action-primary {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .btn-action-primary:hover {
+      background: var(--navy-800);
+    }
+
+    /* DOU Feed */
+    .dou-feed {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .dou-item {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-left: 4px solid var(--navy-800);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.25rem;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 135px 1fr auto;
+      gap: 1rem;
+      align-items: start;
+    }
+
+    @media (max-width: 780px) {
+      .dou-item {
+        grid-template-columns: 1fr;
+        gap: 0.6rem;
+      }
+    }
+
+    .dou-date-col {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .dou-date {
+      font-weight: 800;
+      color: var(--navy-900);
+      font-size: 0.95rem;
+    }
+
+    .dou-org {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--emerald-700);
+      background: var(--emerald-50);
+      border: 1px solid #a7f3d0;
+      border-radius: var(--radius-sm);
+      padding: 0.15rem 0.45rem;
+      display: inline-block;
+      width: fit-content;
+    }
+
+    .dou-content h4 {
+      margin: 0 0 0.35rem;
+      color: var(--navy-900);
+      font-size: 1.02rem;
+    }
+
+    .dou-content p {
+      margin: 0 0 0.4rem;
+      font-size: 0.9rem;
+      color: var(--slate-700);
+    }
+
+    .dou-legal-ref {
+      font-size: 0.82rem;
+      color: var(--slate-500);
+    }
+
+    .dou-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      min-width: 150px;
+    }
+
+    /* Official Repository Tabs */
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tab-btn {
+      padding: 0.7rem 1.15rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--slate-700);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .tab-btn:hover {
+      background: var(--navy-50);
+      border-color: var(--navy-700);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .tab-panel {
+      display: none;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .repo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+
+    .repo-card {
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+      background: var(--slate-50);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .repo-card h4 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--navy-900);
+    }
+
+    .repo-card p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--slate-600);
+    }
+
+    .dfe-table-wrap {
+      overflow-x: auto;
+      margin-top: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.8rem;
+      border-bottom: 1px solid var(--slate-200);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--navy-900);
+      color: var(--white);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tr:hover td {
+      background: var(--slate-50);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: var(--slate-200);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.85em;
+      color: var(--navy-900);
+    }
+
+    /* Interactive Mini-Consulta CST / cClassTrib */
+    .mini-lookup {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--slate-200);
+    }
+
+    .mini-lookup input {
+      width: 100%;
+      max-width: 440px;
+      padding: 0.6rem 0.9rem;
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      margin-bottom: 0.85rem;
+    }
+
+    /* Toast & Share Modal */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 0.85rem 1.2rem;
+      border-radius: var(--radius-md);
+      border-left: 4px solid var(--emerald-500);
+      box-shadow: var(--shadow-lg);
+      font-size: 0.9rem;
+      font-weight: 600;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: all 0.25s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .empty-state {
+      background: var(--white);
+      border: 1px dashed var(--slate-300);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      text-align: center;
+      color: var(--slate-600);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-950);
+      color: var(--slate-300);
+      padding: 2rem 0;
+      font-size: 0.86rem;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    /* Print Styles */
+    @media print {
+      .top-bar,
+      .search-box-wrap,
+      .main-nav,
+      .filters-panel,
+      .card-actions,
+      .dou-actions,
+      .tabs-nav,
+      .btn-outline-light,
+      .toast {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      body.printing-single-card .site-header,
+      body.printing-single-card .section,
+      body.printing-single-card .site-footer {
+        display: none !important;
+      }
+
+      body.printing-single-card #section-orientacoes {
+        display: block !important;
+      }
+
+      body.printing-single-card #section-orientacoes .section-header,
+      body.printing-single-card #section-orientacoes .results-bar,
+      body.printing-single-card #section-orientacoes .rule-card:not(.print-target) {
+        display: none !important;
+      }
+
+      body.printing-single-card .rule-card.print-target {
+        display: block !important;
+        border: 1px solid #999;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- Barra Superior de Status DOU -->
+  <div class="top-bar" role="region" aria-label="Status de atualização oficial">
+    <div class="container top-bar-inner">
+      <div class="dou-badge" id="dou-status-badge" aria-live="polite">
+        <span class="dou-dot" aria-hidden="true"></span>
+        <span id="dou-badge-text">Última verificação no DOU: carregando...</span>
+      </div>
+      <div class="top-bar-meta">
+        <span>Fontes exclusivas: Planalto · RFB · CGIBS · CONFAZ · TCU · Portal DF-e</span>
+        <span id="dou-source-mode">Modo: Sincronizando `atualizacoes.json`</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho e Busca -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">RT</div>
+          <div>
+            <h1>Portal da Reforma Tributária do Consumo</h1>
+            <p>Orientação técnica para clientes PJ e PF · EC 132/2023 · LC 214/2025 · LC 227/2026</p>
+          </div>
+        </div>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#painel-executivo">Painel Executivo</a>
+          <a href="#section-orientacoes">Impactos por Perfil e Setor</a>
+          <a href="#feed-dou">Feed do Diário Oficial</a>
+          <a href="#biblioteca-oficial">Biblioteca Oficial</a>
+        </nav>
+      </div>
+
+      <div class="search-box-wrap">
+        <label class="search-label" for="global-search">
+          Busca instantânea por palavra-chave, norma, CST/cClassTrib ou setor econômico
+        </label>
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <input
+              type="search"
+              id="global-search"
+              class="search-input"
+              placeholder="Ex.: Simples Nacional, 11,3%, produtor rural, aluguel, NF-e ABI, Imposto Seletivo, art. 127..."
+              autocomplete="off"
+            />
+            <button type="button" id="search-clear" class="search-clear" aria-label="Limpar busca">&times;</button>
+          </div>
+          <button type="button" id="btn-print-all" class="btn-outline-light">Imprimir Relatório Completo</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container">
+
+    <!-- 1. PAINEL EXECUTIVO -->
+    <section id="painel-executivo" class="section" aria-labelledby="title-painel">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Visão Executiva · IVA Dual + Imposto Seletivo</span>
+          <h2 id="title-painel" class="section-title">1. Painel Executivo da Reforma Tributária</h2>
+          <p class="section-subtitle">Entenda os três novos tributos e acompanhe o cronograma oficial de transição de 2026 a 2033.</p>
+        </div>
+      </div>
+
+      <!-- Os 3 Tributos -->
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <span class="pillar-badge">Tributo Federal · Art. 195, V da CF/88</span>
+          <h3>CBS — Contribuição sobre Bens e Serviços</h3>
+          <p>Substitui integralmente o <strong>PIS/Pasep e a Cofins</strong> em 2027, com não cumulatividade plena e apuração assistida pela Receita Federal.</p>
+          <div class="pillar-meta">
+            <strong>Status Oficial (Nov/2026):</strong> Em 2026 vigora a alíquota-teste de <strong>0,9%</strong> (compensável/dispensada com cumprimento acessório). Para 2027, o <strong>TCU (Acórdão 2933/2026)</strong> calculou alíquota de referência de <strong>11,3%</strong> (aguardando Resolução do Senado até 15/12/2026).
+          </div>
+        </article>
+
+        <article class="pillar-card pillar-ibs">
+          <span class="pillar-badge">Estados, DF e Municípios · Art. 156-A da CF/88</span>
+          <h3>IBS — Imposto sobre Bens e Serviços</h3>
+          <p>Substitui gradualmente o <strong>ICMS</strong> (estadual) e o <strong>ISS</strong> (municipal) entre 2029 e 2033, com cobrança no destino e gestão pelo <strong>CGIBS</strong>.</p>
+          <div class="pillar-meta">
+            <strong>Status Oficial (Nov/2026):</strong> Em 2026–2028 vigora a alíquota-teste de <strong>0,1%</strong> (dividida em 0,05% estadual + 0,05% municipal em 2027/2028). Regulamentado pela <strong>LC 227/2026</strong> e pela <strong>Resolução CGIBS nº 6/2026 (RIBS)</strong>.
+          </div>
+        </article>
+
+        <article class="pillar-card pillar-is">
+          <span class="pillar-badge">Tributo Federal Extrafiscal · Art. 153, VIII da CF/88</span>
+          <h3>IS — Imposto Seletivo</h3>
+          <p>Incide uma única vez sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente.</p>
+          <div class="pillar-meta">
+            <strong>Status Oficial (Nov/2026):</strong> A <strong>MP nº 1.399/2026</strong> fixou as alíquotas de transição para 2027 (início em <strong>02/02/2027</strong> pela anterioridade nonagesimal) para veículos, fumígenos, bebidas alcoólicas, açucaradas, aeronaves e embarcações.
+          </div>
+        </article>
+      </div>
+
+      <!-- Linha do Tempo Interativa 2026 - 2033 -->
+      <div class="timeline-box" aria-label="Linha do tempo interativa da transição 2026 a 2033">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem;">
+          <h3 style="margin:0;color:var(--navy-900);font-size:1.1rem;">Linha do Tempo Oficial da Transição (2026–2033)</h3>
+          <span style="font-size:0.82rem;color:var(--slate-500);">Clique em cada ano para ver os marcos legais vigentes</span>
+        </div>
+
+        <div class="timeline-years" id="timeline-years" role="tablist" aria-label="Anos da transição">
+          <!-- Gerado via JS -->
+        </div>
+
+        <div class="timeline-detail" id="timeline-detail" aria-live="polite">
+          <!-- Conteúdo dinâmico via JS -->
+        </div>
+      </div>
+
+      <!-- Filtros por Perfil e Setor -->
+      <div id="section-orientacoes">
+        <div class="section-header" style="margin-top:2rem;">
+          <div>
+            <span class="section-kicker">Guia Prático em Duas Camadas</span>
+            <h2 class="section-title">Orientações por Regime Tributário e Setor Econômico</h2>
+            <p class="section-subtitle">Cada card traduz o dispositivo legal para a rotina do cliente e aponta a base oficial no portal governamental.</p>
+          </div>
+        </div>
+
+        <div class="filters-panel" role="region" aria-label="Filtros de perfil e tema">
+          <div class="filter-group">
+            <span class="filter-group-label">1. Filtrar por Perfil de Cliente (Regime):</span>
+            <div class="chip-list" id="profile-filters">
+              <button type="button" class="chip-btn active" data-profile="todos">Todos</button>
+              <button type="button" class="chip-btn" data-profile="simples">Simples Nacional</button>
+              <button type="button" class="chip-btn" data-profile="presumido">Lucro Presumido</button>
+              <button type="button" class="chip-btn" data-profile="real">Lucro Real</button>
+              <button type="button" class="chip-btn" data-profile="pf">Pessoa Física / Agro / Profissional Liberal</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-group-label">2. Filtrar por Tema / Setor:</span>
+            <div class="chip-list" id="sector-filters">
+              <button type="button" class="chip-btn sector-chip active" data-sector="todos">Todos os Temas</button>
+              <button type="button" class="chip-btn sector-chip" data-sector="agro">Reforma Tributária no Setor Agro</button>
+              <button type="button" class="chip-btn sector-chip" data-sector="comercio">Reforma Tributária no Comércio</button>
+              <button type="button" class="chip-btn sector-chip" data-sector="profissoes">Reforma Tributária para Serviços Profissionais Regulamentados</button>
+              <button type="button" class="chip-btn sector-chip" data-sector="servicos">Reforma Tributária para Serviços Gerais</button>
+              <button type="button" class="chip-btn sector-chip" data-sector="telecom">Reforma Tributária para as Telecomunicações</button>
+              <button type="button" class="chip-btn sector-chip" data-sector="imobiliario">Reforma Tributária no Setor Imobiliário</button>
+              <button type="button" class="chip-btn sector-chip" data-sector="seletivo">Reforma Tributária nos Setores do Imposto Seletivo</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <span id="cards-counter">Carregando orientações...</span>
+          <button type="button" id="btn-reset-filters" class="chip-btn" style="display:none;">Limpar filtros</button>
+        </div>
+
+        <div class="cards-grid" id="cards-container">
+          <!-- Renderizado dinamicamente via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FEED DE ATUALIZAÇÕES DO DIÁRIO OFICIAL -->
+    <section id="feed-dou" class="section" aria-labelledby="title-dou">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Monitoramento Contínuo · `atualizacoes.json`</span>
+          <h2 id="title-dou" class="section-title">2. Feed de Atualizações do Diário Oficial da União (DOU)</h2>
+          <p class="section-subtitle">Publicações oficiais recentes relacionadas exclusivamente à Reforma Tributária do Consumo.</p>
+        </div>
+      </div>
+
+      <div class="dou-feed" id="dou-feed-container">
+        <!-- Populado dinamicamente a partir de atualizacoes.json (com fallback oficial) -->
+      </div>
+    </section>
+
+    <!-- 3. BIBLIOTECA OFICIAL E REPOSITÓRIO NORMATIVO -->
+    <section id="biblioteca-oficial" class="section" aria-labelledby="title-biblioteca">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Área Reservada · Fontes Primárias (.gov.br)</span>
+          <h2 id="title-biblioteca" class="section-title">3. Biblioteca Oficial e Repositório Normativo</h2>
+          <p class="section-subtitle">Acesso direto à legislação estruturante, atos infralegais, notas técnicas de DF-e, manuais e tabelas de classificação.</p>
+        </div>
+      </div>
+
+      <div class="tabs-nav" role="tablist" aria-label="Categorias do Repositório Normativo">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="tab-legislacao" id="btn-tab-legislacao">Legislação Estruturante</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-infralegal" id="btn-tab-infralegal">Atos Infralegais e Notas Técnicas (DF-e)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-manuais" id="btn-tab-manuais">Manuais e Cartilhas Oficiais</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-tabelas" id="btn-tab-tabelas">Tabelas (CFOP, CST, cClassTrib, NBS, NCM)</button>
+      </div>
+
+      <!-- Aba 1: Legislação Estruturante -->
+      <div id="tab-legislacao" class="tab-panel active" role="tabpanel" aria-labelledby="btn-tab-legislacao">
+        <div class="repo-grid">
+          <article class="repo-card">
+            <div>
+              <h4>Emenda Constitucional nº 132/2023</h4>
+              <p>Altera o Sistema Tributário Nacional (arts. 145, 149-A, 153 VIII, 156-A, 195 V e ADCT arts. 124–136). Base constitucional da Reforma.</p>
+            </div>
+            <a class="official-link" href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm" target="_blank" rel="noopener noreferrer">Acessar Planalto (.gov.br) &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Lei Complementar nº 214/2025 (Texto Compilado)</h4>
+              <p>Institui o IBS, a CBS e o Imposto Seletivo (544 artigos e anexos). Define fato gerador, não cumulatividade, regimes diferenciados e específicos.</p>
+            </div>
+            <a class="official-link" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank" rel="noopener noreferrer">Acessar Planalto (.gov.br) &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Lei Complementar nº 227/2026 (Conversão do PLP 108)</h4>
+              <p>Publicada em 14/01/2026. Institui o CGIBS, o contencioso administrativo do IBS, regras de distribuição de receita, normas gerais do ITCMD e altera a LC 214/2025.</p>
+            </div>
+            <a class="official-link" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm" target="_blank" rel="noopener noreferrer">Acessar Planalto (.gov.br) &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Lei Complementar nº 235/2026</h4>
+              <p>Publicada em 28/08/2026. Reduz de 50% para 30% o piso de exportação para suspensão de IBS/CBS em agropecuários in natura e ajusta tributação de combustíveis/etanol.</p>
+            </div>
+            <a class="official-link" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm" target="_blank" rel="noopener noreferrer">Acessar Planalto (.gov.br) &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Decreto nº 12.955/2026 (Regulamento da CBS - RCBS)</h4>
+              <p>Publicado em 30/04/2026. Regulamenta operacionalmente a CBS em 620 artigos (Livro I comum ao IBS/CBS e Livro II específico da CBS).</p>
+            </div>
+            <a class="official-link" href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm" target="_blank" rel="noopener noreferrer">Acessar Planalto (.gov.br) &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Medida Provisória nº 1.399/2026 (Imposto Seletivo 2027)</h4>
+              <p>Publicada em 04/11/2026. Fixa alíquotas e regras complementares do Imposto Seletivo para 2027, com produção de efeitos a partir de 02/02/2027.</p>
+            </div>
+            <a class="official-link" href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm" target="_blank" rel="noopener noreferrer">Acessar Planalto (.gov.br) &rarr;</a>
+          </article>
+        </div>
+      </div>
+
+      <!-- Aba 2: Atos Infralegais e Notas Técnicas -->
+      <div id="tab-infralegal" class="tab-panel" role="tabpanel" aria-labelledby="btn-tab-infralegal">
+        <div class="repo-grid">
+          <article class="repo-card">
+            <div>
+              <h4>Resolução CGIBS nº 6/2026 (Regulamento do IBS - RIBS)</h4>
+              <p>Publicada em 30/04/2026 (alterada pela Res. CGIBS nº 13/2026). Contém 617 artigos regulamentando o IBS de forma espelhada ao Decreto 12.955/2026.</p>
+            </div>
+            <a class="official-link" href="https://www.cgibs.gov.br/resolucoes" target="_blank" rel="noopener noreferrer">Portal CGIBS - Resoluções &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Atos Conjuntos RFB/CGIBS (nº 1/2025 a nº 8/2026)</h4>
+              <p>Disciplinam ano-teste 2026 (nº 1), Split Payment APIs (nº 2), DeRE (nº 3), cronograma DF-e (nº 4 e nº 7), PNCT (nº 5), nanoempreendedor (nº 6) e produtor rural/TAC (nº 8).</p>
+            </div>
+            <a class="official-link" href="https://www.cgibs.gov.br/atos-conjuntos" target="_blank" rel="noopener noreferrer">Portal CGIBS - Atos Conjuntos &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Ato Técnico Conjunto nº 10/2026 (RFB/SUFIS/CGIBS)</h4>
+              <p>Publicado em 29/10/2026. Aprova as Notas Técnicas vigentes para 10 modelos de DF-e e a tabela cClassTrib v1.71 (IT 2025.002).</p>
+            </div>
+            <a class="official-link" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ECxaPvwFHQE=" target="_blank" rel="noopener noreferrer">Atos RFB/CGIBS no Portal NF-e &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Convênios e Ajustes SINIEF (CONFAZ)</h4>
+              <p>Ajustes SINIEF 24/2024, 11/2025 (NF-e Simplificada), 49/2025 e Ajustes 37 a 40/2026 integrando ICMS, NF-e, NFC-e, NFCom, CT-e e DC-e à Reforma.</p>
+            </div>
+            <a class="official-link" href="https://www.confaz.fazenda.gov.br/" target="_blank" rel="noopener noreferrer">Portal CONFAZ (.fazenda.gov.br) &rarr;</a>
+          </article>
+        </div>
+
+        <h4 style="margin:1.5rem 0 0.5rem;color:var(--navy-900);">Mapa Oficial de Documentos Fiscais Eletrônicos (DF-e) e Cronograma Vigente (Ato Conjunto nº 4/2026 e nº 7/2026)</h4>
+        <div class="dfe-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Documento Fiscal (Modelo)</th>
+                <th>Nota Técnica / Especificação Oficial</th>
+                <th>Início Obrigatoriedade (Regime Regular)</th>
+                <th>Simples Nacional (Ato Conj. 7/2026)</th>
+                <th>Portal Oficial</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>NF-e (mod. 55) e NFC-e (mod. 65)</strong></td>
+                <td>NT 2025.002-RTC v1.53 · NT 2026.005 / 2026.006 / 2026.007 / 2026.008</td>
+                <td>03/08/2026 (não contr. ICMS: 01/12/2026; monofásico: 01/01/2027)</td>
+                <td>01/03/2027</td>
+                <td><a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer">Portal NF-e</a></td>
+              </tr>
+              <tr>
+                <td><strong>NFS-e (Padrão Nacional)</strong></td>
+                <td>Notas Técnicas SE/CGNFS-e nº 005/2025, 008 e 009/2026</td>
+                <td>01/10/2026 (serviços ISS geral) · 01/01/2027 (locações, condomínios, imateriais) · 01/03/2027 (plataformas e TI)</td>
+                <td>01/01/2027 (ISS geral) / 01/03/2027 (demais)</td>
+                <td><a href="https://www.gov.br/nfse/pt-br" target="_blank" rel="noopener noreferrer">Portal NFS-e</a></td>
+              </tr>
+              <tr>
+                <td><strong>CT-e (mod. 57) e CT-e OS (mod. 67)</strong></td>
+                <td>NT 2025.001 · NT 2026.002 · NT 2026.004 v1.01 · NT 2026.005</td>
+                <td>03/08/2026</td>
+                <td>01/03/2027</td>
+                <td><a href="https://www.cte.fazenda.gov.br" target="_blank" rel="noopener noreferrer">Portal CT-e</a></td>
+              </tr>
+              <tr>
+                <td><strong>MDF-e (mod. 58) e DC-e (mod. 99)</strong></td>
+                <td>NT 2025.001 (MDF-e) · Especificações DC-e (SVRS)</td>
+                <td>03/08/2026</td>
+                <td>01/03/2027</td>
+                <td><a href="https://dfe-portal.svrs.rs.gov.br/" target="_blank" rel="noopener noreferrer">Portal DF-e SVRS</a></td>
+              </tr>
+              <tr>
+                <td><strong>NFCom (mod. 62)</strong></td>
+                <td>NT 2026.002 · NT 2026.004 v1.01 · NT 2026.005</td>
+                <td>01/10/2026</td>
+                <td>01/03/2027</td>
+                <td><a href="https://dfe-portal.svrs.rs.gov.br/" target="_blank" rel="noopener noreferrer">Portal DF-e SVRS</a></td>
+              </tr>
+              <tr>
+                <td><strong>NF3-e (mod. 66 — Energia Elétrica)</strong></td>
+                <td>NT 2025.001 · NT 2026.002 · Especificações RTC</td>
+                <td>03/08/2026</td>
+                <td>01/03/2027</td>
+                <td><a href="https://dfe-portal.svrs.rs.gov.br/" target="_blank" rel="noopener noreferrer">Portal DF-e SVRS</a></td>
+              </tr>
+              <tr>
+                <td><strong>NFAg (mod. 75 — Água e Saneamento)</strong></td>
+                <td>NT 2026.002 · NT 2026.004 v1.01</td>
+                <td>Escalonado 01/12/2026 e ajustes Ato Conj. 7/2026</td>
+                <td>01/03/2027</td>
+                <td><a href="https://dfe-portal.svrs.rs.gov.br/" target="_blank" rel="noopener noreferrer">Portal DF-e SVRS</a></td>
+              </tr>
+              <tr>
+                <td><strong>NFGas (mod. 76 — Gás Canalizado)</strong></td>
+                <td>NT 2026.002 · NT 2026.004 v1.01</td>
+                <td>Escalonado 01/12/2026 e ajustes Ato Conj. 7/2026</td>
+                <td>01/03/2027</td>
+                <td><a href="https://dfe-portal.svrs.rs.gov.br/" target="_blank" rel="noopener noreferrer">Portal DF-e SVRS</a></td>
+              </tr>
+              <tr>
+                <td><strong>NF-e ABI / NFeAB (mod. 77 — Imóveis)</strong></td>
+                <td>NT 2026.001 · IT NFe ABI 2026.003 (Tabela v1.01)</td>
+                <td>Prevista no Ato Conj. 4/2026 (01/12/2026) / Cronograma atualizado Ato Conj. 7/2026</td>
+                <td>01/03/2027</td>
+                <td><a href="https://dfe-portal.svrs.rs.gov.br/" target="_blank" rel="noopener noreferrer">Portal DF-e SVRS</a></td>
+              </tr>
+              <tr>
+                <td><strong>DeRE (Declaração de Regimes Específicos)</strong></td>
+                <td>Manual de Orientação do Usuário v1.3.0 · Leiautes e XSD</td>
+                <td>Eventos de Tabela: 01/10/2026 · Mensal: 15/12/2026 · Transacionais: 01/01/2027</td>
+                <td>01/03/2027</td>
+                <td><a href="https://www.cgibs.gov.br/" target="_blank" rel="noopener noreferrer">Portal CGIBS</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Aba 3: Manuais e Cartilhas -->
+      <div id="tab-manuais" class="tab-panel" role="tabpanel" aria-labelledby="btn-tab-manuais">
+        <div class="repo-grid">
+          <article class="repo-card">
+            <div>
+              <h4>Programa Reforma Tributária do Consumo — Receita Federal</h4>
+              <p>Página central da RFB com Manuais de Serviços da RTC, Manual "Escolha Regime IBS e CBS no Simples Nacional", Curso RFB/CFC e Orientações.</p>
+            </div>
+            <a class="official-link" href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo" target="_blank" rel="noopener noreferrer">Acessar Receita Federal &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Cartilha Orientativa — Apuração Assistida do IBS (CGIBS)</h4>
+              <p>Explica eventos de apuração assistida, destinação para consumo pessoal, créditos, estornos e funcionamento do Portal de Serviços do CGIBS.</p>
+            </div>
+            <a class="official-link" href="https://www.cgibs.gov.br/" target="_blank" rel="noopener noreferrer">Central de Conteúdo CGIBS &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Guia de Orientações para Impactos Administrativos (2ª Ed.)</h4>
+              <p>Elaborado pelo CGIBS em conjunto com estados e municípios para orientar secretarias de Fazenda e contribuintes na transição operacional.</p>
+            </div>
+            <a class="official-link" href="https://www.cgibs.gov.br/" target="_blank" rel="noopener noreferrer">Acessar Guias no CGIBS &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Portal da Regulamentação — Ministério da Fazenda</h4>
+              <p>Documentos conceituais, notas explicativas sobre Cesta Básica Nacional, Cashback, Regimes Diferenciados e Alíquotas de Referência.</p>
+            </div>
+            <a class="official-link" href="https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria" target="_blank" rel="noopener noreferrer">Acessar Ministério da Fazenda &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Manuais do Emissor Nacional NFS-e e APIs (CGNFS-e)</h4>
+              <p>Guia do Emissor Público Nacional Web, Layout DPS (Anexo I) e correlação Item de Serviço × NBS × cClassTrib × cIndOp.</p>
+            </div>
+            <a class="official-link" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica" target="_blank" rel="noopener noreferrer">Biblioteca Técnica NFS-e &rarr;</a>
+          </article>
+        </div>
+      </div>
+
+      <!-- Aba 4: Tabelas de Códigos e Classificação -->
+      <div id="tab-tabelas" class="tab-panel" role="tabpanel" aria-labelledby="btn-tab-tabelas">
+        <div class="repo-grid">
+          <article class="repo-card">
+            <div>
+              <h4>Tabela CST e cClassTrib (IBS/CBS) — IT 2025.002 v1.71</h4>
+              <p>173 códigos de 6 dígitos (3 primeiros = CST) em 18 CSTs oficiais. Obrigatória na parametrização de produtos e serviços nos XMLs.</p>
+            </div>
+            <a class="official-link" href="https://dfe-portal.svrs.rs.gov.br/DFE/ClassificacaoTributaria" target="_blank" rel="noopener noreferrer">Consultar no Portal DF-e SVRS &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Tabela de Crédito Presumido (cCredPres)</h4>
+              <p>Codificação oficial para apropriação de crédito presumido (produtor rural não contribuinte, TAC, resíduos sólidos, ZFM, etc.).</p>
+            </div>
+            <a class="official-link" href="https://dfe-portal.svrs.rs.gov.br/DFE/TabelaCreditoPresumido" target="_blank" rel="noopener noreferrer">Consultar Tabela cCredPres (SVRS) &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Tabela de CFOP e Planilha Oficial Diversos (NF-e)</h4>
+              <p>Download direto das planilhas vigentes de CFOP, cClassTrib, CST e Crédito Presumido no Portal Nacional da NF-e.</p>
+            </div>
+            <a class="official-link" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/NJarYc9nus=" target="_blank" rel="noopener noreferrer">Downloads Portal NF-e &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>NBS — Nomenclatura Brasileira de Serviços (MDIC)</h4>
+              <p>Classificação oficial de serviços, intangíveis e operações patrimoniais exigida na NFS-e para enquadramento de reduções (ex.: 60% saúde/educação).</p>
+            </div>
+            <a class="official-link" href="https://www.gov.br/mdic/pt-br/assuntos/sdic/comercio-e-servicos/nbs-nomenclatura-brasileira-de-servicos" target="_blank" rel="noopener noreferrer">Consultar NBS no MDIC &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>NCM — Nomenclatura Comum do Mercosul (RFB / Siscomex)</h4>
+              <p>Base de classificação de mercadorias para aplicação da Cesta Básica, reduções de 60%, regimes específicos e Imposto Seletivo (MP 1.399/2026).</p>
+            </div>
+            <a class="official-link" href="https://portalunico.siscomex.gov.br/classif/#/sumario?perfil=publico" target="_blank" rel="noopener noreferrer">Portal Único Siscomex (NCM) &rarr;</a>
+          </article>
+
+          <article class="repo-card">
+            <div>
+              <h4>Portal dos DF-e (Conformidade Fácil — SVRS)</h4>
+              <p>Ambiente centralizado para esquemas XSD, Notas Técnicas integradas e tabelas de domínio de NF-e, NFC-e, CT-e, NFCom, NF3-e, NFAg, NFGas e NFe ABI.</p>
+            </div>
+            <a class="official-link" href="https://dfe-portal.svrs.rs.gov.br/" target="_blank" rel="noopener noreferrer">Acessar Portal dos DF-e &rarr;</a>
+          </article>
+        </div>
+
+        <!-- Consulta Rápida CST x cClassTrib -->
+        <div class="mini-lookup">
+          <h4 style="margin:0 0 0.35rem;color:var(--navy-900);">Consulta Rápida de Referência: Principais CST e cClassTrib (IT 2025.002 v1.71)</h4>
+          <p style="margin:0 0 0.75rem;font-size:0.86rem;color:var(--slate-600);">Exemplos reais da tabela oficial (sempre confira a tabela vigente completa no Portal DF-e SVRS antes da parametrização em produção).</p>
+          <input type="search" id="cclasstrib-filter" placeholder="Filtrar por código CST, cClassTrib ou situação (ex.: 200003, cesta básica, monofásica, bonificação)..." aria-label="Filtrar tabela de referência CST e cClassTrib" />
+          <div class="dfe-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>CST</th>
+                  <th>Descrição do CST</th>
+                  <th>Exemplo cClassTrib</th>
+                  <th>Aplicação Prática na LC 214/2025</th>
+                </tr>
+              </thead>
+              <tbody id="cclasstrib-tbody">
+                <!-- Populado via JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:#fff;">Portal Informativo da Reforma Tributária</strong>
+        <p style="margin:0.35rem 0 0;">Material orientativo elaborado com base exclusiva na legislação brasileira vigente até novembro de 2026. Não substitui análise jurídica ou planejamento tributário individualizado por CNPJ/CPF.</p>
+      </div>
+      <div>
+        <p style="margin:0;">Referências primárias: <code>planalto.gov.br</code> · <code>in.gov.br</code> · <code>cgibs.gov.br</code> · <code>gov.br/receitafederal</code> · <code>dfe-portal.svrs.rs.gov.br</code></p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =====================================================================
+         1. LINHA DO TEMPO OFICIAL (2026 - 2033) - EC 132/2023 e LC 214/2025
+         ===================================================================== */
+      const TIMELINE_DATA = [
+        {
+          year: '2026',
+          tag: 'Ano-Teste (Vigente)',
+          title: '2026: Período Educativo, Alíquotas-Teste e Novos DF-e',
+          items: [
+            'Início da cobrança-teste informativa de 0,9% de CBS e 0,1% de IBS (art. 346 da LC 214/2025), dispensado o recolhimento para quem cumprir as obrigações acessórias (art. 348, § 1º).',
+            'Publicação dos Regulamentos da CBS (Decreto nº 12.955/2026) e do IBS (Resolução CGIBS nº 6/2026) em 30/04/2026 e instituição do Programa Nacional de Conformidade Tributária — PNCT (Ato Conjunto RFB/CGIBS nº 5/2026).',
+            'Obrigatoriedade escalonada dos campos de IBS/CBS nos DF-e para o regime regular: NF-e, NFC-e, CT-e, MDF-e, NF3-e e DC-e em 03/08/2026; NFCom e NFS-e ISS geral em 01/10/2026; demais hipóteses reescalonadas pelo Ato Conjunto RFB/CGIBS nº 7/2026.',
+            'TCU aprova cálculo da alíquota de referência da CBS para 2027 em 11,3% (Acórdão nº 2933/2026) e MP nº 1.399/2026 fixa alíquotas de transição do Imposto Seletivo.'
+          ],
+          base: 'EC 132/2023; LC 214/2025 (arts. 346–348); Decreto 12.955/2026; Res. CGIBS 6/2026; Atos Conjuntos RFB/CGIBS 1/2025, 4, 5 e 7/2026.'
+        },
+        {
+          year: '2027',
+          tag: 'CBS Plena + IS',
+          title: '2027: Extinção de PIS/Cofins, IPI a Zero e Início do Imposto Seletivo',
+          items: [
+            'Entrada em vigor plena da CBS (substituindo PIS/Pasep e Cofins) com alíquota de referência a ser fixada por Resolução do Senado até 15/12/2026 (cálculo do TCU: 11,3%; redutor de 0,1 p.p. em 2027/2028 pelo art. 347 da LC 214/2025 devido ao IBS de teste).',
+            'Redução a zero das alíquotas do IPI em todo o país, exceto para produtos com industrialização incentivada na Zona Franca de Manaus (art. 126, III, "a" do ADCT).',
+            'Início da cobrança do Imposto Seletivo (IS) a partir de 02/02/2027, conforme MP nº 1.399/2026 (respeitando a anterioridade nonagesimal).',
+            'IBS segue em alíquota-teste de 0,1% (0,05% estadual + 0,05% municipal).',
+            'Optantes pelo Simples Nacional passam a ter os novos prazos de DF-e (01/01/2027 na NFS-e geral e 01/03/2027 nos demais documentos, pelo Ato Conjunto nº 7/2026) e janela do Simples Híbrido (01 a 31/03/2027).'
+          ],
+          base: 'EC 132/2023 (ADCT art. 126); LC 214/2025 (arts. 41, 344, 347, 349); MP 1.399/2026; Ato Conjunto 7/2026.'
+        },
+        {
+          year: '2028',
+          tag: 'Consolidação CBS',
+          title: '2028: Manutenção da CBS Plena, IS Definitivo e Fim da Dispensa de CNPJ Rural/TAC',
+          items: [
+            'CBS plena em vigor em conjunto com o Imposto Seletivo definitivo (projeto de lei previsto para 2027 com vigência a partir de 01/01/2028).',
+            'IBS mantém alíquota-teste de 0,1% (0,05% UF + 0,05% Município) enquanto estados e municípios calibram a apuração assistida e o split payment.',
+            'Em 31/12/2028 encerra-se a dispensa temporária de inscrição no CNPJ para produtor rural PF e transportador autônomo de cargas não optantes pelo regime regular (Ato Conjunto RFB/CGIBS nº 8/2026) e para nanoempreendedores (Ato Conjunto nº 6/2026).'
+          ],
+          base: 'EC 132/2023 (ADCT art. 126–127); LC 214/2025; Atos Conjuntos RFB/CGIBS 6/2026 e 8/2026.'
+        },
+        {
+          year: '2029',
+          tag: 'Início Transição IBS',
+          title: '2029: Início da Substituição Gradual de ICMS e ISS pelo IBS (10%)',
+          items: [
+            'Redução de 10% nas alíquotas do ICMS e do ISS e correspondente elevação gradual da alíquota do IBS (art. 128 do ADCT).',
+            'Senado Federal fixa a alíquota de referência própria do IBS a partir deste ciclo.',
+            'Redução proporcional de benefícios fiscais de ICMS na mesma razão de 10%.'
+          ],
+          base: 'EC 132/2023 (ADCT arts. 128 e 130); LC 214/2025.'
+        },
+        {
+          year: '2030',
+          tag: 'Transição 20%',
+          title: '2030: Redução de 20% de ICMS e ISS / Avanço do IBS',
+          items: [
+            'Alíquotas de ICMS e ISS reduzidas a 80% do patamar original (corte de 20%).',
+            'Aumento proporcional da parcela do IBS arrecadada no destino e gerida pelo CGIBS.'
+          ],
+          base: 'EC 132/2023 (ADCT art. 128).'
+        },
+        {
+          year: '2031',
+          tag: 'Transição 30%',
+          title: '2031: Redução de 30% de ICMS e ISS e Verificação da Trava de Alíquota (26,5%)',
+          items: [
+            'Alíquotas de ICMS e ISS reduzidas a 70% do patamar original (corte de 30%).',
+            'Ano de revisão legal da alíquota-padrão de referência somada (IBS + CBS) frente ao teto de 26,5% previsto na LC 214/2025.'
+          ],
+          base: 'EC 132/2023 (ADCT art. 128); LC 214/2025 (art. 375).'
+        },
+        {
+          year: '2032',
+          tag: 'Transição 40%',
+          title: '2032: Redução de 40% de ICMS e ISS (Último Ano do Sistema Antigo)',
+          items: [
+            'Alíquotas de ICMS e ISS reduzidas a 60% do patamar original (corte de 40%).',
+            'Último exercício de convivência parcial entre ICMS/ISS e IBS; preparação final para aproveitamento/homologação de saldos credores acumulados de ICMS.'
+          ],
+          base: 'EC 132/2023 (ADCT arts. 128 e 134).'
+        },
+        {
+          year: '2033',
+          tag: 'IVA Dual Pleno',
+          title: '2033: Extinção Integral de ICMS e ISS e Vigência Plena do Novo Sistema',
+          items: [
+            'Extinção definitiva do ICMS e do ISS em todo o território nacional.',
+            'Vigência integral de 100% do IBS (estadual/municipal) e da CBS (federal), ao lado do Imposto Seletivo e do Simples Nacional.',
+            'CNPJ consolida-se como identificador cadastral único dos contribuintes em substituição às inscrições estaduais e municipais para fins de IBS/CBS.'
+          ],
+          base: 'EC 132/2023 (ADCT art. 129); LC 214/2025.'
+        }
+      ];
+
+      /* =====================================================================
+         2. ORIENTAÇÕES DIDÁTICAS (2 CAMADAS) - 100% BASE OFICIAL
+         ===================================================================== */
+      const ORIENTACOES_DATA = [
+        {
+          id: 'card-cbs-2027-tcu',
+          title: 'Alíquota de Referência da CBS para 2027 (Cálculo TCU 11,3%) e Regras de 2026',
+          profiles: ['todos', 'real', 'presumido', 'simples'],
+          sectors: ['comercio', 'servicos', 'telecom', 'agro'],
+          badges: ['Geral', 'Alíquota CBS', '2026–2027'],
+          resumoPratico: 'Em 2026, a CBS (0,9%) e o IBS (0,1%) têm caráter estritamente informativo para quem cumpre as obrigações acessórias nos DF-e. Para 2027 — quando PIS e Cofins serão extintos — o TCU calculou em 28/10/2026 a alíquota de referência da CBS em 11,3% (ainda sujeita à fixação por Resolução do Senado até 15/12/2026). Como o art. 347 reduz 0,1 p.p. da CBS em 2027/2028 por conta do IBS-teste, a referência líquida ficaria em 11,2% se mantido o número do TCU.',
+          regimes: {
+            simples: 'Permanece no DAS sem alteração automática. Quem optar pelo "Simples Híbrido" passa a destacar a CBS cheia por fora.',
+            presumido: 'Deixa de pagar PIS/Cofins cumulativo (3,65% sem crédito) em 2027 e entra na CBS com crédito amplo sobre despesas e insumos.',
+            real: 'Substitui PIS/Cofins (9,25%) pela CBS em 2027, ampliando fortemente o direito a crédito sobre serviços, energia, aluguéis e bens de capital.',
+            pf: 'PF não contribuinte não destaca CBS, mas sente o efeito nos preços conforme a cadeia. PF contribuinte habitual segue regra própria.'
+          },
+          baseLegal: 'EC 132/2023 (ADCT art. 130); LC 214/2025 (arts. 14, 344, 346–353); Acórdão TCU nº 2933/2026-Plenário (TC 006.529/2026-7).',
+          linkTexto: 'Texto oficial da LC 214/2025 (Planalto)',
+          linkUrl: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm'
+        },
+        {
+          id: 'card-simples-hibrido',
+          title: 'Simples Nacional Híbrido: Ficar no DAS ou Recolher IBS e CBS "Por Fora"?',
+          profiles: ['simples'],
+          sectors: ['comercio', 'servicos', 'profissoes'],
+          badges: ['Simples Nacional', 'Opção Semestral', 'B2B vs B2C'],
+          resumoPratico: 'A micro e pequena empresa do Simples Nacional não é obrigada a mudar sua carga dentro do DAS. Porém, se permanecer no DAS, transfere ao cliente apenas o crédito equivalente ao percentual efetivo de IBS/CBS pago no Simples. Se vender para outras empresas (B2B) que exigem crédito integral, o art. 41, § 3º permite optar semestralmente pelo "Simples Híbrido": manter IRPJ/CSLL/CPP no DAS e apurar IBS/CBS por fora no regime regular.',
+          regimes: {
+            simples: 'Janela de opção prevista para 01 a 31/03/2027 (Res. CGSN 190/194). MEI não pode exercer a opção híbrida.',
+            presumido: 'Clientes no Presumido comprando do Simples passarão a comparar o crédito gerado pelo fornecedor.',
+            real: 'Compradores no Lucro Real preferirão fornecedores que transfiram crédito integral (Simples Híbrido ou Regime Regular).',
+            pf: 'Consumidor final (PF) não toma crédito; para empresas B2C, permanecer no DAS costuma ser mais vantajoso.'
+          },
+          baseLegal: 'CF/88, art. 146, § 2º (EC 132/2023); LC 214/2025, art. 41, §§ 1º a 6º; Manual RFB de Escolha de Regime no Simples Nacional.',
+          linkTexto: 'Manual Oficial RFB — Simples Nacional na RTC',
+          linkUrl: 'https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo'
+        },
+        {
+          id: 'card-setor-agro',
+          title: 'Setor Agropecuário: Limite de R$ 3,6 Milhões, Crédito Presumido e Dispensa de CNPJ',
+          profiles: ['pf', 'real', 'presumido', 'simples'],
+          sectors: ['agro'],
+          badges: ['Setor Agro', 'Produtor Rural', 'LC 235/2026'],
+          resumoPratico: 'Produtores rurais (PF ou PJ) com receita anual inferior a R$ 3,6 milhões (corrigida pelo IPCA a partir de 2027) são NÃO contribuintes de IBS/CBS, salvo opção voluntária. Quem compra deles no regime regular tem direito a crédito presumido. Além disso, o Ato Conjunto RFB/CGIBS nº 8/2026 dispensou até 31/12/2028 o produtor rural PF não optante de se inscrever no CNPJ (segue usando CPF), e a LC 235/2026 reduziu de 50% para 30% o percentual de receita de exportação exigido para suspender IBS/CBS na compra de produto agropecuário in natura para industrialização e exportação.',
+          regimes: {
+            simples: 'Agroindústrias no Simples que exportam ou vendem a tradings devem avaliar o impacto na transferência de crédito.',
+            presumido: 'Insumos agropecuários e produtos agropecuários in natura têm redução de 60% nas alíquotas (arts. 138 e 140), com diferimento em operações específicas.',
+            real: 'Cooperativas e agroindústrias no Lucro Real aproveitam crédito presumido nas compras de produtor não contribuinte (art. 168) e suspensão ampliada pela LC 235/2026.',
+            pf: 'Produtor Rural PF abaixo de R$ 3,6 mi não paga IBS/CBS diretamente, mantém CPF até 2028 e compra tratores/máquinas agrícolas com alíquota zero (art. 110).'
+          },
+          baseLegal: 'LC 214/2025 (arts. 110, 138, 164–168); LC 235/2026 (altera art. 82, § 11, I); Ato Conjunto RFB/CGIBS nº 8/2026 (DOU 18/11/2026).',
+          linkTexto: 'Atos Conjuntos RFB/CGIBS Oficiais',
+          linkUrl: 'https://www.cgibs.gov.br/atos-conjuntos'
+        },
+        {
+          id: 'card-profissoes-regulamentadas',
+          title: 'Serviços Profissionais Regulamentados: Redução de 30% (Art. 127) vs. 60% Saúde (Art. 128)',
+          profiles: ['presumido', 'real', 'simples', 'pf'],
+          sectors: ['profissoes'],
+          badges: ['Profissões Reguladas', 'Redução 30%', 'Saúde 60%'],
+          resumoPratico: 'Advogados, contadores, engenheiros, arquitetos, administradores, economistas, veterinários e outras categorias do rol taxativo de 18 profissões do art. 127 têm redução de 30% nas alíquotas de IBS e CBS. Para sociedades (PJ), exige-se o cumprimento cumulativo de 5 requisitos (todos os sócios habilitados no conselho, sem sócio PJ, sem participação em outra PJ, objeto exclusivo e serviços prestados diretamente pelos sócios). Já serviços de saúde listados no Anexo III (médicos, dentistas, psicólogos, fisioterapeutas etc.) contam com redução maior, de 60% (art. 128).',
+          regimes: {
+            simples: 'Sociedades no Simples não aplicam os redutores de 30%/60% dentro do DAS (apenas se optarem pelo Simples Híbrido).',
+            presumido: 'Principal grupo impactado: troca 3,65% de PIS/Cofins + ISS fixo/2%–5% pela CBS/IBS com redução de 30% (ou 60% na saúde) sobre folha/insumos quase sem crédito.',
+            real: 'Escritórios e clínicas no Lucro Real aproveitam o redutor de 30%/60% mais o crédito amplo de tecnologia, aluguel e terceirizados.',
+            pf: 'Autônomos habilitados em conselho de classe (PF contribuinte ou não) aplicam o redutor de 30% (ou 60% saúde) se enquadrados no regime regular.'
+          },
+          baseLegal: 'LC 214/2025, arts. 127 (incisos I a XVIII e § 1º), 128, 130 e Anexo III; Decreto nº 12.955/2026, art. 202.',
+          linkTexto: 'LC 214/2025 Compilada (Planalto)',
+          linkUrl: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm'
+        },
+        {
+          id: 'card-servicos-gerais',
+          title: 'Serviços Gerais e Novo Cronograma da NFS-e Nacional (Ato Conjunto nº 7/2026)',
+          profiles: ['presumido', 'real', 'simples'],
+          sectors: ['servicos'],
+          badges: ['Serviços Gerais', 'NFS-e', 'NBS'],
+          resumoPratico: 'Prestadores de serviços em geral (TI, consultoria, marketing, manutenção, terceirização) migram do ISS cumulativo + PIS/Cofins para o IVA Dual no destino. Na parte operacional, o Ato Conjunto RFB/CGIBS nº 7/2026 (DOU 13/11/2026) escalonou a obrigatoriedade dos campos IBS/CBS na NFS-e: serviços sujeitos ao ISS geral iniciaram em 01/10/2026; locações, condomínios e bens imateriais passaram para 01/01/2027; e plataformas digitais e serviços de TI (subitens 1.03, 1.05 e 1.09 da LC 116) foram prorrogados para 01/03/2027.',
+          regimes: {
+            simples: 'Empresas do Simples Nacional começam na NFS-e em 01/01/2027 (ISS geral) ou 01/03/2027 (demais hipóteses).',
+            presumido: 'Atenção à alíquota cheia (sem redução setorial): contratos B2B precisam ser renegociados considerando que o tomador agora recupera crédito integral.',
+            real: 'Substitui PIS/Cofins (9,25%) + ISS pela CBS/IBS no destino, com exigência de vínculo à NBS e cIndOp na NFS-e.',
+            pf: 'Prestadores PF habituais seguem os prazos do regime regular ou dispensa específica se nanoempreendedores (até 31/12/2028).'
+          },
+          baseLegal: 'LC 214/2025, arts. 4º, 11 e 22; Ato Conjunto RFB/CGIBS nº 4/2026 e nº 7/2026 (DOU 13/11/2026); NT SE/CGNFS-e 008 e 009/2026.',
+          linkTexto: 'Comunicado Oficial CGNFS-e (Portal Gov.br)',
+          linkUrl: 'https://www.gov.br/nfse/pt-br'
+        },
+        {
+          id: 'card-comercio',
+          title: 'Comércio (Varejo e Atacado): Cesta Básica Zero, Cashback, NF-e Simplificada e cClassTrib',
+          profiles: ['simples', 'presumido', 'real'],
+          sectors: ['comercio'],
+          badges: ['Comércio', 'cClassTrib v1.71', 'Cesta Básica'],
+          resumoPratico: 'O comércio ganha simplificação com o fim gradual da substituição tributária do ICMS e das alíquotas interestaduais. Produtos da Cesta Básica Nacional (Anexo I da LC 214/2025) têm alíquota zero de IBS/CBS e famílias do CadÚnico recebem Cashback. No caixa (PDV), o Ajuste SINIEF 11/2025 criou a NF-e Simplificada para vendas presenciais a CNPJ, e todos os itens da NF-e/NFC-e (obrigatórios no regime regular desde 03/08/2026 e no Simples em 01/03/2027) exigem o par CST + cClassTrib (tabela IT 2025.002 v1.71).',
+          regimes: {
+            simples: 'Obrigação de destaque IBS/CBS na NF-e/NFC-e prorrogada para 01/03/2027 pelo Ato Conjunto nº 7/2026.',
+            presumido: 'Comércio atacadista e varejista sai da cumulatividade de PIS/Cofins e passa a tomar crédito sobre mercadorias, fretes, aluguel e energia.',
+            real: 'Atenção máxima ao cadastro de NCM × CST × cClassTrib (v1.71) e à integração de meios de pagamento para o futuro Split Payment (NT 2026.006).',
+            pf: 'Consumidor final de baixa renda (CadÚnico) terá devolução (cashback) sobre gás, energia, água/esgoto, telecom e itens essenciais.'
+          },
+          baseLegal: 'LC 214/2025 (arts. 112–125 e Anexo I); Ajuste SINIEF 11/2025; Ato Técnico Conjunto nº 10/2026 (IT 2025.002 v1.71); Ato Conjunto 7/2026.',
+          linkTexto: 'Portal Nacional da NF-e (NTs e Tabelas)',
+          linkUrl: 'https://www.nfe.fazenda.gov.br/portal/principal.aspx'
+        },
+        {
+          id: 'card-telecom',
+          title: 'Telecomunicações: Redução de Carga Histórica de ICMS e NFCom (Modelo 62)',
+          profiles: ['real', 'presumido', 'simples'],
+          sectors: ['telecom'],
+          badges: ['Telecomunicações', 'NFCom mod. 62', 'Destino'],
+          resumoPratico: 'O setor de telecomunicações (operadoras, provedores de internet e TV por assinatura) sofreu historicamente com alíquotas elevadas de ICMS. Com a Reforma, telecom passa a ser tributada no destino pela alíquota-padrão de IBS/CBS (com fim do ISS/ICMS até 2033) e gera crédito pleno para clientes empresariais. Na emissão fiscal, a NFCom (modelo 62) passou a exigir os campos de IBS e CBS em 01/10/2026 para o regime regular (Ato Conjunto nº 4/2026) e em 01/03/2027 para o Simples Nacional (Ato Conjunto nº 7/2026).',
+          regimes: {
+            simples: 'Provedores regionais no Simples Nacional passam a incluir grupos IBS/CBS na NFCom em 01/03/2027 (Ato Conj. 7/2026).',
+            presumido: 'Provedores no Presumido avaliam a transição de PIS/Cofins (3,65%) para CBS em 2027 frente ao crédito de links, torres e equipamentos.',
+            real: 'Operadoras no Lucro Real adequam a NFCom às NTs 2026.002 e 2026.004 v1.01, incluindo vinculação a meios de pagamento e cashback.',
+            pf: 'Assinantes inscritos no CadÚnico terão direito a cashback parcial em serviços de telecomunicação previstos em regulamento.'
+          },
+          baseLegal: 'LC 214/2025 (arts. 112–124); Atos Conjuntos RFB/CGIBS nº 4/2026 e nº 7/2026; Ato Técnico Conjunto nº 10/2026 (NFCom NTs 2026.004/2026.005).',
+          linkTexto: 'Portal DF-e SVRS (NFCom)',
+          linkUrl: 'https://dfe-portal.svrs.rs.gov.br/'
+        },
+        {
+          id: 'card-imobiliario',
+          title: 'Setor Imobiliário: Reduções de 70%/50%, Redutor Social, Aluguel PF, CIB e NF-e ABI',
+          profiles: ['pf', 'presumido', 'real', 'simples'],
+          sectors: ['imobiliario'],
+          badges: ['Imobiliário', 'Aluguel PF', 'NF-e ABI mod. 77'],
+          resumoPratico: 'Operações imobiliárias têm regime específico (arts. 251–270 da LC 214/2025): redução de 70% na alíquota de locação/arrendamento e de 50% na alienação de imóveis, além de Redutor Social (abatimento de R$ 600/mês por imóvel residencial locado, art. 260) e Redutor de Ajuste. Pessoas Físicas locadoras só entram como contribuintes se tiverem mais de 3 imóveis locados E receita anual acima de R$ 240 mil (ou > R$ 288 mil no ano). Locação residencial de temporada até 90 dias segue regra de hotelaria (redução de 40%, art. 253). Condomínios não são contribuintes em regra, mas precisam observar prazos de NFS-e (01/01/2027).',
+          regimes: {
+            simples: 'Imobiliárias e administradoras no Simples mantêm regime do DAS, mas devem adequar emissão de NFS-e e DeRE até 01/03/2027.',
+            presumido: 'Incorporadoras e holdings patrimoniais devem comparar o regime de transição opcional (3,65% sobre contratos anteriores, art. 485/487) com o regime específico.',
+            real: 'Construtoras e loteadoras passam a apurar pelo regime específico com NF-e ABI (mod. 77), DeRE (a partir de 15/12/2026/01/01/2027) e código CIB/Sinter.',
+            pf: 'PF locadora com até 3 imóveis e receita anual <= R$ 240 mil fica fora do IBS/CBS (paga apenas IRPF). Acima disso, recolhe com redução de 70% e redutor social.'
+          },
+          baseLegal: 'LC 214/2025 (arts. 251–270, 485–487); LC 227/2026; Ato Conjunto RFB/CGIBS nº 7/2026; IT NFe ABI 2026.003.',
+          linkTexto: 'LC 214/2025 (Arts. 251 a 270 — Planalto)',
+          linkUrl: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm'
+        },
+        {
+          id: 'card-imposto-seletivo',
+          title: 'Setores do Imposto Seletivo (IS): Alíquotas da MP 1.399/2026 a Partir de 02/02/2027',
+          profiles: ['real', 'presumido', 'simples'],
+          sectors: ['seletivo'],
+          badges: ['Imposto Seletivo', 'MP 1.399/2026', 'Vigência 02/02/2027'],
+          resumoPratico: 'A MP nº 1.399/2026 (DOU 04/11/2026) definiu as alíquotas de transição do Imposto Seletivo para 2027, com efeitos a partir de 02/02/2027 (90 dias da publicação). Exemplos fixados para 2027: bebidas açucaradas (2,6%), cervejas de malte (4,2%), demais bebidas alcoólicas (8% a 24%), cigarros e cigarrilhas (66,7% + R$ 3,50), veículos NCM 87.03 (alíquota-base 6,3% × fator 1,21 com critérios de eficiência energética e alíquota zero para versões sustentáveis Mover, PcD e táxi), aeronaves (6,8%) e barcos a motor (12%). O IS não gera crédito nas etapas seguintes.',
+          regimes: {
+            simples: 'Fabricantes, importadores ou extratores de bens sujeitos ao IS recolhem o imposto normalmente, pois o IS não é abrangido pelo DAS.',
+            presumido: 'Varejistas não recolhem IS na revenda (incidência monofásica no fabricante/importador/extrator), mas o tributo integra a base de cálculo de IBS/CBS.',
+            real: 'Indústrias, importadoras e mineradoras sujeitas ao IS terão Apuração Assistida (art. 12 da MP 1.399/2026) e devem acompanhar a tramitação da MP e da PEC 22/2026 (IPI em jan/2027).',
+            pf: 'Consumidor final arca com a repercussão econômica do IS embutida no preço dos itens gravosos à saúde ou ao meio ambiente.'
+          },
+          baseLegal: 'EC 132/2023 (art. 153, VIII); LC 214/2025 (Livro II, arts. 409–438); Medida Provisória nº 1.399, de 04/11/2026 (DOU Ed. Extra).',
+          linkTexto: 'MP nº 1.399/2026 Oficial (Planalto)',
+          linkUrl: 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm'
+        },
+        {
+          id: 'card-pnct-conformidade',
+          title: 'Programa Nacional de Conformidade Tributária (PNCT) e Tolerância em 2026',
+          profiles: ['todos', 'real', 'presumido', 'simples'],
+          sectors: ['comercio', 'servicos', 'agro', 'telecom', 'imobiliario'],
+          badges: ['PNCT 2026', 'Conformidade', 'Contador'],
+          resumoPratico: 'O Ato Conjunto RFB/CGIBS nº 5/2026 regulamentou o PNCT para 2026, garantindo adaptação assistida sem caráter punitivo imediato aos contribuintes que demonstrarem evolução contínua no registro de IBS/CBS nos DF-e, atenderem às comunicações fiscais, retificarem inconsistências até 31/12/2026 e mantiverem Profissional da Contabilidade indicado como responsável pela conformidade.',
+          regimes: {
+            simples: 'Proteção educativa em 2026 para optantes que já estão emitindo com campos informativos antes da obrigatoriedade plena de 2027.',
+            presumido: 'Evita autuações por falhas de parametrização inicial durante o segundo semestre de 2026, desde que retificadas até 31/12/2026.',
+            real: 'Exige monitoramento ativo das inconsistências apontadas pelo Fisco e formalização do contador responsável pela conformidade.',
+            pf: 'Pessoas físicas equiparadas ou obrigadas a DF-e também contam com o fluxo educativo de regularização.'
+          },
+          baseLegal: 'LC 214/2025, arts. 471-A a 471-C (incluídos pela LC 227/2026); Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026.',
+          linkTexto: 'Atos Conjuntos no Portal CGIBS',
+          linkUrl: 'https://www.cgibs.gov.br/atos-conjuntos'
+        },
+        {
+          id: 'card-itcmd-lc227',
+          title: 'Novo ITCMD Nacional (Doações e Heranças): Progressividade e Quotas Societárias',
+          profiles: ['pf', 'presumido', 'real'],
+          sectors: ['imobiliario', 'agro'],
+          badges: ['LC 227/2026', 'ITCMD', 'Planejamento Sucessório'],
+          resumoPratico: 'Embora o foco principal da Reforma seja o consumo, a LC 227/2026 (conversão do PLP 108/2024) também instituiu normas gerais nacionais para o ITCMD: tornou obrigatória a aplicação de alíquotas progressivas por faixas em todos os estados, definiu a cobrança sobre bens móveis/títulos no domicílio do doador ou falecido e ajustou critérios de avaliação de quotas e ações de sociedades (impactando holdings patrimoniais e sucessões rurais/imobiliárias), observadas as leis estaduais e anterioridades.',
+          regimes: {
+            simples: 'Transferência de quotas de ME/EPP em doação ou sucessão passa a seguir critérios de patrimônio líquido ajustado ou valor de mercado conforme lei estadual.',
+            presumido: 'Holdings familiares no Lucro Presumido devem revisar planejamentos sucessórios diante da progressividade obrigatória estadual.',
+            real: 'Grupos empresariais com bens no exterior têm agora competência estadual definida pela LC 227/2026.',
+            pf: 'Pessoas físicas que planejam doações em vida ou inventários devem acompanhar a legislação do respectivo estado de domicílio.'
+          },
+          baseLegal: 'EC 132/2023 (art. 155, § 1º da CF/88); Lei Complementar nº 227, de 13/01/2026 (DOU 14/01/2026).',
+          linkTexto: 'Texto oficial da LC 227/2026 (Planalto)',
+          linkUrl: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm'
+        }
+      ];
+
+      /* =====================================================================
+         3. TABELA DE REFERÊNCIA RÁPIDA CST × cClassTrib (IT 2025.002 v1.71)
+         ===================================================================== */
+      const CCLASSTRIB_SAMPLES = [
+        { cst: '000', cstDesc: 'Tributação integral', code: '000001', app: 'Operações tributadas integralmente pelo IBS e CBS (alíquota-padrão).' },
+        { cst: '010', cstDesc: 'Tributação com alíquotas uniformes (setor financeiro)', code: '010001', app: 'Operações de instituições financeiras / serviços financeiros (alíquota uniforme).' },
+        { cst: '200', cstDesc: 'Alíquota zero / reduzida', code: '200003', app: 'Vendas de produtos destinados à alimentação humana relacionados no Anexo I (Cesta Básica — alíquota zero).' },
+        { cst: '200', cstDesc: 'Alíquota zero / reduzida', code: '200014', app: 'Fornecimento de serviços de saúde humana do Anexo III (redução de 60% nas alíquotas).' },
+        { cst: '200', cstDesc: 'Alíquota zero / reduzida', code: '200046', app: 'Serviços de profissões intelectuais de natureza científica, literária ou artística (art. 127 — redução de 30%).' },
+        { cst: '200', cstDesc: 'Alíquota zero / reduzida', code: '200047', app: 'Operações com bens imóveis — locação, cessão onerosa e arrendamento (redução de 70%).' },
+        { cst: '222', cstDesc: 'Redução de base de cálculo', code: '222001', app: 'Regimes específicos com redução de base de cálculo (ex.: imóveis / redutor de ajuste / redutor social).' },
+        { cst: '400', cstDesc: 'Isenção', code: '400001', app: 'Operações isentas conforme hipóteses expressas da LC 214/2025 (ex.: transporte público coletivo).' },
+        { cst: '410', cstDesc: 'Imunidade e não incidência', code: '410001', app: 'Bonificações, transferências entre estabelecimentos do mesmo titular ou exportações imunes (verificar código específico).' },
+        { cst: '510', cstDesc: 'Diferimento', code: '510001', app: 'Operações sujeitas ao diferimento (ex.: energia elétrica / insumos agropecuários conforme art. 138/regulamento).' },
+        { cst: '550', cstDesc: 'Suspensão', code: '550001', app: 'Exportação / regimes aduaneiros / aquisição de produtos agropecuários in natura para exportação (LC 235/2026).' },
+        { cst: '620', cstDesc: 'Tributação monofásica', code: '620001', app: 'Combustíveis e lubrificantes sujeitos à incidência monofásica de IBS/CBS (art. 172 e ss.).' }
+      ];
+
+      /* =====================================================================
+         4. FALLBACK OFICIAL PARA O FEED DO DOU (SE atualizacoes.json NÃO EXISTIR)
+         ===================================================================== */
+      const FALLBACK_DOU_DATA = {
+        ultima_verificacao_dou: '2026-11-27T07:00:00-03:00',
+        fonte: 'Base Oficial Embutida (conecte atualizacoes.json para atualização automática via GAS)',
+        atualizacoes: [
+          {
+            id: 'dou-2026-11-18-ato8',
+            data: '2026-11-18',
+            ato: 'Ato Conjunto RFB/CGIBS nº 8, de 13/11/2026',
+            orgao: 'RFB / CGIBS',
+            categoria: 'Cadastro (CNPJ / Agro / TAC)',
+            resumo_pratico: 'Dispensa até 31/12/2028 a inscrição no CNPJ para produtor rural Pessoa Física e transportador autônomo de cargas (TAC) não optantes pelo regime regular de IBS/CBS (art. 164 da LC 214/2025).',
+            base_legal: 'LC 214/2025, art. 21, § 5º e art. 164.',
+            link_oficial: 'https://www.cgibs.gov.br/atos-conjuntos'
+          },
+          {
+            id: 'dou-2026-11-13-ato7',
+            data: '2026-11-13',
+            ato: 'Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026',
+            orgao: 'RFB / CGIBS',
+            categoria: 'Obrigações Acessórias (DF-e)',
+            resumo_pratico: 'Altera o Ato Conjunto nº 4/2026 e prorroga para 01/03/2027 a obrigatoriedade dos campos IBS/CBS nos DF-e (NF-e, NFC-e, CT-e, NFCom, etc.) para optantes pelo Simples Nacional, além de escalonar NFS-e de locações/condomínios (01/01/2027) e plataformas/TI (01/03/2027).',
+            base_legal: 'Altera Ato Conjunto RFB/CGIBS nº 4/2026.',
+            link_oficial: 'https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-7-de-11-de-novembro-de-2026-744148934'
+          },
+          {
+            id: 'dou-2026-11-04-mp1399',
+            data: '2026-11-04',
+            ato: 'Medida Provisória nº 1.399, de 04/11/2026',
+            orgao: 'Presidência da República',
+            categoria: 'Imposto Seletivo (IS)',
+            resumo_pratico: 'Fixa alíquotas de transição do Imposto Seletivo para 2027 (veículos, bebidas alcoólicas e açucaradas, cigarros, aeronaves e embarcações), cria a Apuração Assistida do IS e produz efeitos a partir de 02/02/2027.',
+            base_legal: 'CF/88, art. 153, VIII; LC 214/2025, Livro II.',
+            link_oficial: 'https://www.in.gov.br/web/dou/-/medida-provisoria-n-1.399-de-4-de-novembro-de-2026-741754451'
+          },
+          {
+            id: 'dou-2026-10-29-atc10',
+            data: '2026-10-29',
+            ato: 'Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 10/2026',
+            orgao: 'RFB / ENCAT / CGIBS',
+            categoria: 'Notas Técnicas & cClassTrib',
+            resumo_pratico: 'Aprova as versões vigentes das Notas Técnicas de 10 modelos de DF-e (incluindo NT 2025.002-RTC v1.53) e atualiza a tabela de classificação tributária (IT 2025.002 v1.71).',
+            base_legal: 'Ato Conjunto RFB/CGIBS nº 4/2026.',
+            link_oficial: 'https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ECxaPvwFHQE='
+          },
+          {
+            id: 'dou-2026-10-28-tcu2933',
+            data: '2026-10-28',
+            ato: 'Acórdão TCU nº 2933/2026 — Plenário',
+            orgao: 'Tribunal de Contas da União',
+            categoria: 'Alíquota de Referência (CBS)',
+            resumo_pratico: 'Aprova o cálculo da alíquota de referência da CBS para 2027 em 11,3% (equivalente à arrecadação de PIS/Cofins), encaminhando o estudo ao Senado Federal para fixação via Resolução até 15/12/2026.',
+            base_legal: 'LC 214/2025, arts. 14 e 344–353.',
+            link_oficial: 'https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria'
+          },
+          {
+            id: 'dou-2026-08-28-lc235',
+            data: '2026-08-28',
+            ato: 'Lei Complementar nº 235, de 27/08/2026',
+            orgao: 'Presidência da República',
+            categoria: 'Agropecuária & Combustíveis',
+            resumo_pratico: 'Reduz de 50% para 30% a exigência mínima de receita de exportação para suspensão de IBS/CBS na aquisição de produtos agropecuários in natura para industrialização, e ajusta regras de etanol e combustíveis.',
+            base_legal: 'Altera art. 82, § 11, I e outros dispositivos da LC 214/2025.',
+            link_oficial: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm'
+          },
+          {
+            id: 'dou-2026-04-30-regulamentos',
+            data: '2026-04-30',
+            ato: 'Decreto nº 12.955/2026 (RCBS) e Resolução CGIBS nº 6/2026 (RIBS)',
+            orgao: 'Executivo Federal / CGIBS',
+            categoria: 'Regulamentação Geral',
+            resumo_pratico: 'Publicam os Regulamentos operacionais completos da CBS (620 artigos) e do IBS (617 artigos), detalhando regras de crédito, momento do fato gerador, local da operação e regimes específicos.',
+            base_legal: 'LC 214/2025 e LC 227/2026.',
+            link_oficial: 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm'
+          }
+        ]
+      };
+
+      /* =====================================================================
+         5. ESTADO DA APLICAÇÃO E UTILITÁRIOS
+         ===================================================================== */
+      const state = {
+        profile: 'todos',
+        sector: 'todos',
+        search: '',
+        activeYear: '2026'
+      };
+
+      function normalizeText(str) {
+        return (str || '')
+          .toString()
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '');
+      }
+
+      function escapeHtml(str) {
+        return (str || '').toString()
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function formatDateBR(isoDate) {
+        if (!isoDate) return '';
+        const match = isoDate.match(/^(\d{4})-(\d{2})-(\d{2})/);
+        if (match) return `${match[3]}/${match[2]}/${match[1]}`;
+        return isoDate;
+      }
+
+      function formatDateTimeBR(isoString) {
+        if (!isoString) return 'Não informada';
+        const d = new Date(isoString);
+        if (isNaN(d.getTime())) return isoString;
+        return d.toLocaleString('pt-BR', {
+          day: '2-digit',
+          month: '2-digit',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit'
+        });
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 3200);
+      }
+
+      /* =====================================================================
+         6. RENDERIZAÇÃO: LINHA DO TEMPO (2026 - 2033)
+         ===================================================================== */
+      function renderTimeline() {
+        const yearsContainer = document.getElementById('timeline-years');
+        const detailContainer = document.getElementById('timeline-detail');
+
+        yearsContainer.innerHTML = TIMELINE_DATA.map(item => `
+          <button
+            type="button"
+            class="year-btn ${item.year === state.activeYear ? 'active' : ''}"
+            data-year="${item.year}"
+            role="tab"
+            aria-selected="${item.year === state.activeYear}"
+          >
+            <span>${item.year}</span>
+            <small>${escapeHtml(item.tag)}</small>
+          </button>
+        `).join('');
+
+        const active = TIMELINE_DATA.find(t => t.year === state.activeYear) || TIMELINE_DATA[0];
+        detailContainer.innerHTML = `
+          <h4>${escapeHtml(active.title)}</h4>
+          <ul>
+            ${active.items.map(li => `<li>${escapeHtml(li)}</li>`).join('')}
+          </ul>
+          <p style="margin:0;font-size:0.84rem;color:var(--slate-600);">
+            <strong>Base Legal Oficial:</strong> ${escapeHtml(active.base)}
+          </p>
+        `;
+      }
+
+      document.getElementById('timeline-years').addEventListener('click', (e) => {
+        const btn = e.target.closest('.year-btn');
+        if (!btn) return;
+        state.activeYear = btn.dataset.year;
+        renderTimeline();
+      });
+
+      /* =====================================================================
+         7. RENDERIZAÇÃO: CARDS DE ORIENTAÇÃO (2 CAMADAS) + COMPARTILHAR/IMPRIMIR
+         ===================================================================== */
+      function renderCards() {
+        const container = document.getElementById('cards-container');
+        const counter = document.getElementById('cards-counter');
+        const resetBtn = document.getElementById('btn-reset-filters');
+        const q = normalizeText(state.search.trim());
+
+        const filtered = ORIENTACOES_DATA.filter(card => {
+          const matchProfile = state.profile === 'todos' || card.profiles.includes(state.profile);
+          const matchSector = state.sector === 'todos' || card.sectors.includes(state.sector);
+
+          if (!matchProfile || !matchSector) return false;
+          if (!q) return true;
+
+          const haystack = normalizeText([
+            card.title,
+            card.resumoPratico,
+            card.regimes.simples,
+            card.regimes.presumido,
+            card.regimes.real,
+            card.regimes.pf,
+            card.baseLegal,
+            card.badges.join(' ')
+          ].join(' '));
+
+          return haystack.includes(q);
+        });
+
+        const hasFilter = state.profile !== 'todos' || state.sector !== 'todos' || q !== '';
+        resetBtn.style.display = hasFilter ? 'inline-block' : 'none';
+        counter.textContent = `Exibindo ${filtered.length} de ${ORIENTACOES_DATA.length} orientações técnicas oficiais`;
+
+        if (filtered.length === 0) {
+          container.innerHTML = `
+            <div class="empty-state" style="grid-column:1 / -1;">
+              <strong>Nenhuma orientação encontrada para os filtros selecionados.</strong>
+              <p style="margin:0.4rem 0 0;">Tente remover um dos filtros ou buscar por outro termo (ex.: "Simples", "Agro", "NF-e", "11,3%").</p>
+            </div>
+          `;
+          return;
+        }
+
+        container.innerHTML = filtered.map(card => `
+          <article class="rule-card" id="${escapeHtml(card.id)}" data-card-id="${escapeHtml(card.id)}">
+            <div>
+              <div class="card-tags">
+                ${card.badges.map((b, i) => `<span class="tag ${i === 0 ? 'tag-emerald' : ''}">${escapeHtml(b)}</span>`).join('')}
+              </div>
+              <h3>${escapeHtml(card.title)}</h3>
+
+              <!-- Camada 1: O que mudou na prática -->
+              <div class="layer-box layer-practice">
+                <div class="layer-title">O que mudou na prática</div>
+                <p>${escapeHtml(card.resumoPratico)}</p>
+                <div class="regime-grid">
+                  <div class="regime-item">
+                    <strong>Simples Nacional</strong>
+                    <span>${escapeHtml(card.regimes.simples)}</span>
+                  </div>
+                  <div class="regime-item">
+                    <strong>Lucro Presumido</strong>
+                    <span>${escapeHtml(card.regimes.presumido)}</span>
+                  </div>
+                  <div class="regime-item">
+                    <strong>Lucro Real</strong>
+                    <span>${escapeHtml(card.regimes.real)}</span>
+                  </div>
+                  <div class="regime-item">
+                    <strong>PF / Agro / Prof. Liberal</strong>
+                    <span>${escapeHtml(card.regimes.pf)}</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Camada 2: Base Legal Oficial -->
+              <div class="layer-box layer-legal">
+                <div class="layer-title">Base Legal Oficial</div>
+                <p>${escapeHtml(card.baseLegal)}</p>
+                <a class="official-link" href="${escapeHtml(card.linkUrl)}" target="_blank" rel="noopener noreferrer">
+                  ${escapeHtml(card.linkTexto)} &rarr;
+                </a>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="btn-action btn-action-primary btn-share-card" data-id="${escapeHtml(card.id)}">
+                Compartilhar com Cliente
+              </button>
+              <button type="button" class="btn-action btn-print-card" data-id="${escapeHtml(card.id)}">
+                Imprimir Resumo
+              </button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      /* Ações de Compartilhar e Imprimir Card */
+      document.getElementById('cards-container').addEventListener('click', async (e) => {
+        const shareBtn = e.target.closest('.btn-share-card');
+        const printBtn = e.target.closest('.btn-print-card');
+
+        if (shareBtn) {
+          const card = ORIENTACOES_DATA.find(c => c.id === shareBtn.dataset.id);
+          if (!card) return;
+
+          const message = [
+            `*INFORMATIVO CONTÁBIL — REFORMA TRIBUTÁRIA*`,
+            `*${card.title}*`,
+            ``,
+            `*O que muda na prática:*`,
+            card.resumoPratico,
+            ``,
+            `• *Simples Nacional:* ${card.regimes.simples}`,
+            `• *Lucro Presumido:* ${card.regimes.presumido}`,
+            `• *Lucro Real:* ${card.regimes.real}`,
+            `• *PF / Agro / Prof. Liberal:* ${card.regimes.pf}`,
+            ``,
+            `*Base Legal Oficial:* ${card.baseLegal}`,
+            `Fonte oficial: ${card.linkUrl}`
+          ].join('\n');
+
+          if (navigator.share) {
+            try {
+              await navigator.share({ title: card.title, text: message });
+              return;
+            } catch (_) {
+              /* Usuário cancelou ou fallback para clipboard */
+            }
+          }
+
+          try {
+            await navigator.clipboard.writeText(message);
+            showToast('Resumo formatado copiado para colar no WhatsApp ou E-mail do cliente!');
+          } catch (_) {
+            window.prompt('Copie o texto abaixo para enviar ao seu cliente:', message);
+          }
+        }
+
+        if (printBtn) {
+          const cardEl = document.getElementById(printBtn.dataset.id);
+          if (!cardEl) return;
+
+          document.body.classList.add('printing-single-card');
+          cardEl.classList.add('print-target');
+          window.print();
+          setTimeout(() => {
+            document.body.classList.remove('printing-single-card');
+            cardEl.classList.remove('print-target');
+          }, 300);
+        }
+      });
+
+      /* =====================================================================
+         8. EVENTOS DE FILTRO E BUSCA INSTANTÂNEA
+         ===================================================================== */
+      document.getElementById('profile-filters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.chip-btn');
+        if (!btn) return;
+        document.querySelectorAll('#profile-filters .chip-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.profile = btn.dataset.profile;
+        renderCards();
+      });
+
+      document.getElementById('sector-filters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.chip-btn');
+        if (!btn) return;
+        document.querySelectorAll('#sector-filters .chip-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.sector = btn.dataset.sector;
+        renderCards();
+      });
+
+      const searchInput = document.getElementById('global-search');
+      const searchClear = document.getElementById('search-clear');
+
+      searchInput.addEventListener('input', () => {
+        state.search = searchInput.value;
+        searchClear.classList.toggle('visible', state.search.length > 0);
+        renderCards();
+        renderDouFeed();
+      });
+
+      searchClear.addEventListener('click', () => {
+        searchInput.value = '';
+        state.search = '';
+        searchClear.classList.remove('visible');
+        renderCards();
+        renderDouFeed();
+        searchInput.focus();
+      });
+
+      document.getElementById('btn-reset-filters').addEventListener('click', () => {
+        state.profile = 'todos';
+        state.sector = 'todos';
+        state.search = '';
+        searchInput.value = '';
+        searchClear.classList.remove('visible');
+        document.querySelectorAll('#profile-filters .chip-btn').forEach(b => b.classList.toggle('active', b.dataset.profile === 'todos'));
+        document.querySelectorAll('#sector-filters .chip-btn').forEach(b => b.classList.toggle('active', b.dataset.sector === 'todos'));
+        renderCards();
+        renderDouFeed();
+      });
+
+      document.getElementById('btn-print-all').addEventListener('click', () => {
+        document.body.classList.remove('printing-single-card');
+        window.print();
+      });
+
+      /* =====================================================================
+         9. FEED DINÂMICO DO DOU (atualizacoes.json + FALLBACK OFICIAL)
+         ===================================================================== */
+      let douPayload = FALLBACK_DOU_DATA;
+
+      function renderDouFeed() {
+        const container = document.getElementById('dou-feed-container');
+        const q = normalizeText(state.search.trim());
+        const items = (douPayload.atualizacoes || []).filter(item => {
+          if (!q) return true;
+          const text = normalizeText(`${item.ato} ${item.orgao} ${item.categoria} ${item.resumo_pratico} ${item.base_legal}`);
+          return text.includes(q);
+        });
+
+        if (items.length === 0) {
+          container.innerHTML = `<div class="empty-state">Nenhuma publicação do DOU corresponde ao termo pesquisado.</div>`;
+          return;
+        }
+
+        container.innerHTML = items.map(item => `
+          <article class="dou-item">
+            <div class="dou-date-col">
+              <span class="dou-date">${escapeHtml(formatDateBR(item.data))}</span>
+              <span class="dou-org">${escapeHtml(item.orgao)}</span>
+              <span style="font-size:0.76rem;color:var(--slate-500);font-weight:600;">${escapeHtml(item.categoria || 'Reforma Tributária')}</span>
+            </div>
+            <div class="dou-content">
+              <h4>${escapeHtml(item.ato)}</h4>
+              <p>${escapeHtml(item.resumo_pratico)}</p>
+              <div class="dou-legal-ref"><strong>Base Legal:</strong> ${escapeHtml(item.base_legal)}</div>
+            </div>
+            <div class="dou-actions">
+              <a class="btn-action btn-action-primary" href="${escapeHtml(item.link_oficial)}" target="_blank" rel="noopener noreferrer">
+                Ver Ato Oficial &rarr;
+              </a>
+              <button type="button" class="btn-action btn-share-dou" data-dou-id="${escapeHtml(item.id || item.ato)}">
+                Copiar Resumo
+              </button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      document.getElementById('dou-feed-container').addEventListener('click', async (e) => {
+        const btn = e.target.closest('.btn-share-dou');
+        if (!btn) return;
+        const item = (douPayload.atualizacoes || []).find(i => (i.id || i.ato) === btn.dataset.douId);
+        if (!item) return;
+
+        const txt = `*ATUALIZAÇÃO DOU — REFORMA TRIBUTÁRIA*\n*${item.ato}* (${formatDateBR(item.data)})\n\n${item.resumo_pratico}\nBase Legal: ${item.base_legal}\nFonte: ${item.link_oficial}`;
+        try {
+          await navigator.clipboard.writeText(txt);
+          showToast('Resumo da publicação do DOU copiado!');
+        } catch (_) {
+          window.prompt('Copie o resumo abaixo:', txt);
+        }
+      });
+
+      async function loadDouUpdates() {
+        const badgeText = document.getElementById('dou-badge-text');
+        const modeText = document.getElementById('dou-source-mode');
+
+        try {
+          const response = await fetch('./atualizacoes.json', { cache: 'no-store' });
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          const data = await response.json();
+          if (data && Array.isArray(data.atualizacoes) && data.atualizacoes.length > 0) {
+            douPayload = data;
+            badgeText.textContent = `Última verificação no DOU: ${formatDateTimeBR(data.ultima_verificacao_dou)}`;
+            modeText.textContent = 'Modo: Conectado ao atualizacoes.json (Automático)';
+          } else {
+            throw new Error('JSON sem lista de atualizações');
+          }
+        } catch (_) {
+          douPayload = FALLBACK_DOU_DATA;
+          badgeText.textContent = `Última verificação no DOU: ${formatDateTimeBR(FALLBACK_DOU_DATA.ultima_verificacao_dou)}`;
+          modeText.textContent = 'Modo: Base Oficial Embutida (aguardando atualizacoes.json)';
+        }
+
+        renderDouFeed();
+      }
+
+      /* =====================================================================
+         10. ABAS DA BIBLIOTECA OFICIAL E TABELA CST × cClassTrib
+         ===================================================================== */
+      const tabButtons = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+
+      tabButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('aria-controls');
+          tabButtons.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
+          tabPanels.forEach(p => p.classList.toggle('active', p.id === targetId));
+        });
+      });
+
+      function renderCclassTable(filter = '') {
+        const tbody = document.getElementById('cclasstrib-tbody');
+        const q = normalizeText(filter.trim());
+        const rows = CCLASSTRIB_SAMPLES.filter(r => {
+          if (!q) return true;
+          return normalizeText(`${r.cst} ${r.cstDesc} ${r.code} ${r.app}`).includes(q);
+        });
+
+        if (rows.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="4" style="text-align:center;color:var(--slate-500);">Nenhum código encontrado nesta amostra. Consulte a tabela completa de 173 códigos no Portal DF-e SVRS acima.</td></tr>`;
+          return;
+        }
+
+        tbody.innerHTML = rows.map(r => `
+          <tr>
+            <td><code>${escapeHtml(r.cst)}</code></td>
+            <td>${escapeHtml(r.cstDesc)}</td>
+            <td><code>${escapeHtml(r.code)}</code></td>
+            <td>${escapeHtml(r.app)}</td>
+          </tr>
+        `).join('');
+      }
+
+      document.getElementById('cclasstrib-filter').addEventListener('input', (e) => {
+        renderCclassTable(e.target.value);
+      });
+
+      /* =====================================================================
+         INICIALIZAÇÃO DO PORTAL
+         ===================================================================== */
+      renderTimeline();
+      renderCards();
+      renderCclassTable();
+      loadDouUpdates();
+    })();
+  </script>
+</body>
+</html>
