@@ -1,5 +1,76 @@
 {
-  "ultima_verificacao_dou": "2026-11-27T02:45:55-03:00",
+  "ultima_verificacao_dou": "2026-11-27T07:30:00-03:00",
   "fonte": "Diário Oficial da União (Imprensa Nacional - in.gov.br)",
-  "atualizacoes": []
+  "atualizacoes": [
+    {
+      "id": "dou-2026-11-18-ato8",
+      "data": "2026-11-18",
+      "ato": "Ato Conjunto RFB/CGIBS nº 8, de 13/11/2026",
+      "orgao": "RFB / CGIBS",
+      "categoria": "Cadastro (CNPJ / Agro / TAC)",
+      "resumo_pratico": "Dispensa até 31/12/2028 a inscrição no CNPJ para produtor rural Pessoa Física e transportador autônomo de cargas (TAC) não optantes pelo regime regular de IBS/CBS (art. 164 da LC 214/2025).",
+      "base_legal": "LC 214/2025, art. 21, § 5º e art. 164.",
+      "link_oficial": "https://cgibs.gov.br"
+    },
+    {
+      "id": "dou-2026-11-13-ato7",
+      "data": "2026-11-13",
+      "ato": "Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026",
+      "orgao": "RFB / CGIBS",
+      "categoria": "Obrigações Acessórias (DF-e)",
+      "resumo_pratico": "Altera o Ato Conjunto nº 4/2026 e prorroga para 01/03/2027 a obrigatoriedade dos campos IBS/CBS nos DF-e (NF-e, NFC-e, CT-e, NFCom, etc.) para optantes pelo Simples Nacional, além de escalonar NFS-e de locações/condomínios (01/01/2027) e plataformas/TI (01/03/2027).",
+      "base_legal": "Altera Ato Conjunto RFB/CGIBS nº 4/2026.",
+      "link_oficial": "https://in.gov.br"
+    },
+    {
+      "id": "dou-2026-11-04-mp1399",
+      "data": "2026-11-04",
+      "ato": "Medida Provisória nº 1.399, de 04/11/2026",
+      "orgao": "Presidência da República",
+      "categoria": "Imposto Seletivo (IS)",
+      "resumo_pratico": "Fixa alíquotas de transição do Imposto Seletivo para 2027 (veículos, bebidas alcoólicas e açucaradas, cigarros, aeronaves e embarcações), cria a Apuração Assistida do IS e produz efeitos a partir de 02/02/2027.",
+      "base_legal": "CF/88, art. 153, VIII; LC 214/2025, Livro II.",
+      "link_oficial": "https://in.gov.br"
+    },
+    {
+      "id": "dou-2026-10-29-atc10",
+      "data": "2026-10-29",
+      "ato": "Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 10/2026",
+      "orgao": "RFB / ENCAT / CGIBS",
+      "categoria": "Notas Técnicas & cClassTrib",
+      "resumo_pratico": "Aprova as versões vigentes das Notas Técnicas de 10 modelos de DF-e (incluindo NT 2025.002-RTC v1.53) e atualiza a tabela de classificação tributária (IT 2025.002 v1.71).",
+      "base_legal": "Ato Conjunto RFB/CGIBS nº 4/2026.",
+      "link_oficial": "https://fazenda.gov.br"
+    },
+    {
+      "id": "dou-2026-10-28-tcu2933",
+      "data": "2026-10-28",
+      "ato": "Acórdão TCU nº 2933/2026 — Plenário",
+      "orgao": "Tribunal de Contas da União",
+      "categoria": "Alíquota de Referência (CBS)",
+      "resumo_pratico": "Aprova o cálculo da alíquota de referência da CBS para 2027 em 11,3% (equivalente à arrecadação de PIS/Cofins), encaminhando o estudo ao Senado Federal para fixação via Resolução até 15/12/2026.",
+      "base_legal": "LC 214/2025, arts. 14 e 344–353.",
+      "link_oficial": "https://www.gov.br"
+    },
+    {
+      "id": "dou-2026-08-28-lc235",
+      "data": "2026-08-28",
+      "ato": "Lei Complementar nº 235, de 27/08/2026",
+      "orgao": "Presidência da República",
+      "categoria": "Agropecuária & Combustíveis",
+      "resumo_pratico": "Reduz de 50% para 30% a exigência mínima de receita de exportação para suspensão de IBS/CBS na aquisição de produtos agropecuários in natura para industrialização, e ajusta regras de etanol e combustíveis.",
+      "base_legal": "Altera art. 82, § 11, I e outros dispositivos da LC 214/2025.",
+      "link_oficial": "https://planalto.gov.br"
+    },
+    {
+      "id": "dou-2026-04-30-regulamentos",
+      "data": "2026-04-30",
+      "ato": "Decreto nº 12.955/2026 (RCBS) e Resolução CGIBS nº 6/2026 (RIBS)",
+      "orgao": "Executivo Federal / CGIBS",
+      "categoria": "Regulamentação Geral",
+      "resumo_pratico": "Publicam os Regulamentos operacionais completos da CBS (620 artigos) e do IBS (617 artigos), detalhando regras de crédito, momento do fato gerador, local da operação e regimes específicos.",
+      "base_legal": "LC 214/2025 e LC 227/2026.",
+      "link_oficial": "https://planalto.gov.br"
+    }
+  ]
 }
